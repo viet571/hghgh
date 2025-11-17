@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+#preview {
+  width: 500px;
+  height: 300px;
+  margin: 0 auto 20px;
+  line-height: 300px;
+  font-size: 24px;
+  color: white;
+  background-color: gray;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #333;
+}
+
+.thumbnails img {
+  width: 150px;
+  height: 150px;
+  margin: 5px;
+  cursor: pointer;
+  border: 2px solid #333;
+  transition: transform 0.2s;
+}
+
+.thumbnails img:hover {
+  transform: scale(1.05);
+  border-color: #000;
+}
